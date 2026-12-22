@@ -666,7 +666,28 @@ body[data-view="va"] .nx-va,body[data-view="qa"] .nx-qa{display:none;}
   </div>
   <div class="case-head" id="case-studies" data-v="va">
     <div><p class="eyebrow" style="margin:0 0 6px">Case studies</p><h2>Practice projects, start to finish</h2></div>
-    <p>A practice CRM, the n8n automation behind it, and an AI assistant that sorts the inbox and drafts the replies.</p>
+    <p>An AI assistant that sorts the inbox and drafts the replies, a practice CRM, and the n8n automation behind it.</p>
+  </div>
+
+  <div class="t ink s6" id="ai-email" data-v="va">
+    <div class="feat-grid">
+      <div>
+        <p class="eyebrow">Automation project &middot; AI &middot; n8n</p>
+        <h2>AI Email Assistant</h2>
+        <p>An n8n workflow that reads every new email, sorts it with AI, drafts a branded reply for a person to review, logs it to Google Sheets and alerts the team when something is urgent. Spam is cleaned up on its own.</p>
+        <p style="margin-top:12px">It runs by itself every minute, handles several emails at once, and has a backup AI model and a failure alert in case anything breaks.</p>
+        <ul class="feat-stats"><li><b>4</b>email types sorted</li><li><b>&lt;12 s</b>per run, start to finish</li><li><b>0</b>replies sent without review</li></ul>
+        <div class="chips" style="margin:0 0 20px"><span class="chip">n8n</span><span class="chip">Groq AI</span><span class="chip">Gmail</span><span class="chip">Google Sheets</span><span class="chip">Error handling</span></div>
+        <button class="pill feat-btn" type="button" id="aiOpen">Start walkthrough</button>
+      </div>
+      <div class="ev-feed" role="img" aria-label="Four example emails and what the assistant did: an inquiry got a draft reply, an invoice question got a draft reply, a sparking outlet was flagged High and alerted, and a phishing email was archived as spam">
+        <div class="ev-row"><code>Inquiry</code><span>Bathroom remodel quote: draft reply, logged</span></div>
+        <div class="ev-row"><code>Invoice</code><span>Payment confirmation: draft reply, logged</span></div>
+        <div class="ev-row"><code>Complaint &middot; High</code><span>Outlet sparking: draft reply and urgent alert</span></div>
+        <div class="ev-row"><code>Spam</code><span>Phishing email: draft deleted, archived</span></div>
+        <p class="ev-cap">Results from the live test. Fictional customers.</p>
+      </div>
+    </div>
   </div>
 
   <div class="t mint s6" id="crm-practice" data-v="va">
@@ -701,27 +722,6 @@ body[data-view="va"] .nx-va,body[data-view="qa"] .nx-qa{display:none;}
         <div class="ev-row"><code>deal moved to Won</code><span>Thank-you email that names the project</span></div>
         <div class="ev-row"><code>deal moved to Lost</code><span>Feedback request email</span></div>
         <p class="ev-cap">Illustration of the four paths. Fictional contacts.</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="t ink s6" id="ai-email" data-v="va">
-    <div class="feat-grid">
-      <div>
-        <p class="eyebrow">Automation project &middot; AI &middot; n8n</p>
-        <h2>AI Email Assistant</h2>
-        <p>An n8n workflow that reads every new email, sorts it with AI, drafts a branded reply for a person to review, logs it to Google Sheets and alerts the team when something is urgent. Spam is cleaned up on its own.</p>
-        <p style="margin-top:12px">It runs by itself every minute, handles several emails at once, and has a backup AI model and a failure alert in case anything breaks.</p>
-        <ul class="feat-stats"><li><b>4</b>email types sorted</li><li><b>&lt;12 s</b>per run, start to finish</li><li><b>0</b>replies sent without review</li></ul>
-        <div class="chips" style="margin:0 0 20px"><span class="chip">n8n</span><span class="chip">Groq AI</span><span class="chip">Gmail</span><span class="chip">Google Sheets</span><span class="chip">Error handling</span></div>
-        <button class="pill feat-btn" type="button" id="aiOpen">Start walkthrough</button>
-      </div>
-      <div class="ev-feed" role="img" aria-label="Four example emails and what the assistant did: an inquiry got a draft reply, an invoice question got a draft reply, a sparking outlet was flagged High and alerted, and a phishing email was archived as spam">
-        <div class="ev-row"><code>Inquiry</code><span>Bathroom remodel quote: draft reply, logged</span></div>
-        <div class="ev-row"><code>Invoice</code><span>Payment confirmation: draft reply, logged</span></div>
-        <div class="ev-row"><code>Complaint &middot; High</code><span>Outlet sparking: draft reply and urgent alert</span></div>
-        <div class="ev-row"><code>Spam</code><span>Phishing email: draft deleted, archived</span></div>
-        <p class="ev-cap">Results from the live test. Fictional customers.</p>
       </div>
     </div>
   </div>
